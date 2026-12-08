@@ -1,5 +1,5 @@
 # Scout-Regeln. Nur die Zahl bzw. den Text rechts vom = ändern. Punkt statt Komma.
-coins = BTC,ETH
+coins = BTC,ETH,SOL,XRP,DOGE,BNB
 durchschnitt_kerzen = 50        # Trend: Durchschnitt auf dem 1-Stunden-Chart
 mindest_anstieg_prozent = 1.5   # so stark muss der Anstieg gewesen sein
 ruecksetzer_min_prozent = 30    # Anteil des Anstiegs, der wieder abgegeben wird
