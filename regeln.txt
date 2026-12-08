@@ -1,0 +1,13 @@
+# Scout-Regeln. Nur die Zahl bzw. den Text rechts vom = ändern. Punkt statt Komma.
+coins = BTC,ETH
+durchschnitt_kerzen = 50        # Trend: Durchschnitt auf dem 1-Stunden-Chart
+mindest_anstieg_prozent = 1.5   # so stark muss der Anstieg gewesen sein
+ruecksetzer_min_prozent = 30    # Anteil des Anstiegs, der wieder abgegeben wird
+ruecksetzer_max_prozent = 50
+stop_puffer_prozent = 0.1       # Abstand des Stops unter dem Tief
+ziel_a_prozent = 1.2            # Ziel A: fester Kursgewinn
+ziel_b_faktor = 2               # Ziel B: Vielfaches des Stop-Abstands
+spielgeld_konto = 1000
+risiko_prozent = 1
+gebuehren_prozent = 0.19        # SCHÄTZUNG für Kauf + Verkauf, ohne Slippage und Funding
+max_hebel = 5
