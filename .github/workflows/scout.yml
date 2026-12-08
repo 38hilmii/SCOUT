@@ -1,0 +1,21 @@
+name: Scout
+on:
+  schedule:
+    - cron: "3,18,33,48 * * * *"
+  workflow_dispatch:
+concurrency: scout
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: stand.json
+          key: stand-${{ github.run_id }}
+          restore-keys: stand-
+      - run: python3 scout.py
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          TEST: ${{ github.event_name }}
